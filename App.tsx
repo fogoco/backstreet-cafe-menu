@@ -118,37 +118,6 @@ const App: React.FC = () => {
         onClose={() => setIsDetailModalOpen(false)}
       />
 
-      {/* Floating Info Footer */}
-      <footer className="fixed bottom-16 left-1/2 -translate-x-1/2 w-[90%] max-w-md z-40">
-        <div className="bg-black/90 backdrop-blur-lg text-white p-4 rounded-3xl shadow-2xl border border-white/10 flex justify-around items-center">
-          <div className="text-center">
-            <p className="text-[10px] text-brand-yellow uppercase font-bold">Rating</p>
-            <div className="flex items-center gap-1 justify-center">
-              <span className="font-bold">4.8</span>
-              <div className="flex gap-0.5 ml-1">
-                <i className="fas fa-star text-brand-yellow text-[10px]"></i>
-                <i className="fas fa-star text-brand-yellow text-[10px]"></i>
-                <i className="fas fa-star text-brand-yellow text-[10px]"></i>
-                <i className="fas fa-star text-brand-yellow text-[10px]"></i>
-                <div className="relative">
-                  <i className="far fa-star text-brand-yellow text-[10px]"></i>
-                  <i className="fas fa-star text-brand-yellow text-[10px] absolute top-0 left-0" style={{ clipPath: 'inset(0 50% 0 0)' }}></i>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="h-8 w-px bg-white/20"></div>
-          <div className="text-center">
-            <p className="text-[10px] text-brand-yellow uppercase font-bold">Reviews</p>
-            <p className="font-bold">900+</p>
-          </div>
-          <div className="h-8 w-px bg-white/20"></div>
-          <div className="bg-brand-yellow text-white px-4 py-2 rounded-xl font-bold text-xs text-center">
-            Order at the counter
-          </div>
-        </div>
-      </footer>
-
       {/* Address */}
       <div className="fixed bottom-0 left-0 right-0 z-30 bg-white py-3">
         <p className="text-center text-sm text-gray-800">

@@ -15,11 +15,12 @@ const Header: React.FC = () => {
           className="h-32 w-auto object-contain mx-auto"
         />
       </div>
-      
+
       <h1 className="text-4xl font-brand text-gray-900 mb-2">BackStreet Cafe Menu</h1>
       <p className="text-gray-500 max-w-md mx-auto text-sm">
         Fresh • Local • Mostly House-Made
       </p>
+
       <div className="mt-6 flex justify-center gap-6 text-gray-400">
         <a href="#" className="hover:text-brand-yellow transition-colors"><i className="fab fa-facebook-f"></i></a>
         <a href="#" className="hover:text-brand-yellow transition-colors"><i className="fab fa-instagram"></i></a>

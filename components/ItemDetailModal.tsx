@@ -42,10 +42,10 @@ const ItemDetailModal: React.FC<ItemDetailModalProps> = ({ item, isOpen, onClose
       >
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 z-10 bg-white/90 backdrop-blur-sm rounded-full w-10 h-10 flex items-center justify-center hover:bg-brand-yellow hover:text-white transition-all shadow-lg"
+          className="absolute top-4 right-4 z-10 bg-white/90 text-gray-800 backdrop-blur-sm rounded-full w-10 h-10 flex items-center justify-center hover:bg-brand-yellow hover:text-white transition-all shadow-lg"
           aria-label="Close"
         >
-          <i className="fas fa-times text-lg"></i>
+          <span className="text-2xl leading-none">×</span>
         </button>
 
         <div 
