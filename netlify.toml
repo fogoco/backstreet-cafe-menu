@@ -1,0 +1,26 @@
+# This project is retired. The cafe's menu is served from
+# https://backstreetcafe.com.au/menu, which is the single source of truth for
+# dishes and prices.
+#
+# The build still runs, but nothing it produces is served: the catch-all
+# redirect below is forced, so it takes precedence over index.html and every
+# other built file.
+#
+# Why it was retired, 26/09/2026:
+#
+# Cost - the page loaded 93 photographs at full camera resolution (3461x2307)
+# and displayed them as 158px thumbnails. That is 13.9 MB per visit, about 3 GB
+# a month, roughly 30% of the Fogo.Co Netlify credit allowance.
+#
+# Correctness - it had drifted into a second, stale price list. The Green Brekky
+# Burrito showed $23.90 against a real $24.90, the Brekky Burger $17.90 against
+# $18.90.
+#
+# Redirecting rather than deleting keeps any QR code, bookmark or search result
+# still pointing here working, and passes their ranking to the real menu.
+
+[[redirects]]
+from = "/*"
+to = "https://backstreetcafe.com.au/menu"
+status = 301
+force = true
